@@ -1,22 +1,23 @@
 When the application receives a packet with the header MS, it checks if the amount of elements is valid. If it is not, it's discarded. If it is, it calls handle_chatmessage in courtroom, passing the elements as a pointer. The packet is formatted as follows:
 
 MS#chat#
-<pre-emote>#
-<character>#
-<emote>#
-<message>#
-<side>#
-<sfx-name>#
-<emote_modifier>#
-<char_id>#
-<sfx_delay>#
-<objection_modifier>#
-<evidence>#
-<placeholder>#
-<realization>#
-<text_color>#%
+pre-emote#
+character#
+emote#
+message#
+side#
+sfx-name#
+emote_modifier#
+char_id#
+sfx_delay#
+objection_modifier#
+evidence#
+placeholder#
+realization#
+text_color#%
 
 The - X shows which position in the contents array the element is
+
 **chat - 0**
 Static value. Might be possible to replace with a variable without breaking compatibility.
 
