@@ -40,13 +40,13 @@ Which side the character is on. Valid arguments; wit, def, pro, jud, hld, hlp
 Name of the sfx that should play during the pre-animation
 
 **emote_modifier - 7**
-A number that dictates emote behavior.\
-0 = do not play preanimation, overridden by a non-0 objection_modifier\
-1 = play preanimation(and sfx)\
-2 = do not play preanimation and do not show desk\
-3 = play preanimation and do not show desk\
-4 = play preanimation(with desk) then zoom\
-5 = no preanimation and zoom\
+A number that dictates emote behavior.
+* 0 = do not play preanimation, overridden by a non-0 objection_modifier
+* 1 = play preanimation(and sfx)
+* 2 = do not play preanimation and do not show desk
+* 3 = play preanimation and do not show desk
+* 4 = play preanimation(with desk) then zoom
+* 5 = no preanimation and zoom
 
 NOTE: these might be changed to stay consistent with 1.x behavior.
 
