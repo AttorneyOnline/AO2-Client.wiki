@@ -36,7 +36,7 @@ The chatmessage, displayed in the chatbox and the IC log
 ###**side - 5**
 Which side the character is on. Valid arguments; wit, def, pro, jud, hld, hlp
 
-###**sfx-name - 6**
+###**sfx_name - 6**
 Name of the sfx that should play during the pre-animation
 
 ###**emote_modifier - 7**
