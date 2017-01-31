@@ -18,7 +18,7 @@ text_color#%
 
 The - X shows which position in the contents array the element is
 
-**chat - 0**
+### **chat - 0**
 Static value. Might be possible to replace with a variable without breaking compatibility.
 
 **pre_emote - 1**
