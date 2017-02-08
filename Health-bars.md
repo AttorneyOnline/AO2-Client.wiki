@@ -2,7 +2,7 @@ Health bars are often used in cases to keep track of penalties. There are two su
 
 They are modified using packets with the HP header in the following format:
 
-HP#<n1>#<n2>#%
+HP#n1#n2#%
 
 ### n1
 
