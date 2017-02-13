@@ -45,8 +45,9 @@ A number that dictates emote behavior.
 * 1 = play preanimation(and sfx)
 * 2 = play preanimation and play objection
 * 3 = _unused_
-* 4 = play preanimation(with desk) then zoom(AO2 only)
+* 4 = _unused_
 * 5 = no preanimation and zoom
+* 6 = objection and zoom, no preanim
 
 NOTE: these might be changed to stay consistent with 1.x behavior.
 
