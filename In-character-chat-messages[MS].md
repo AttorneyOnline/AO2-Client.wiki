@@ -82,5 +82,7 @@ A number that specifices which color the text of the chat message should be
 * 3 = orange
 * 4 = blue(also disables talking animation)
 * 5 = yellow(AO2 only)
+* 6 = black
+* 7 = it's a secret to everybody
 
 
