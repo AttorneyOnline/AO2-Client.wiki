@@ -59,11 +59,11 @@ Breaks 1.x if it does not appear in both places, AO2 only relies on index 8
 Dictates how long in milliseconds the client should wait from preanimation has started playing until playing the associated sfx
 
 ### **objection_modifier - 10**
-Dictates if the player uses an objection, hold it or take that
-0 = nothing
-1 = hold it
-2 = objection
-3 = take that
+Dictates if the player uses an objection, hold it or take that  
+* 0 = nothing
+* 1 = hold it
+* 2 = objection
+* 3 = take that
 
 ### **evidence - 11**
 ID of the evidence presented. 0 is no evidence presented, so it evidence ID starts from 1
