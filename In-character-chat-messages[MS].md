@@ -69,10 +69,14 @@ Dictates if the player uses an objection, hold it or take that
 ID of the evidence presented. 0 is no evidence presented, so it evidence ID starts from 1
 
 ### **char_id/flip - 12**
-A potentially ambiguous field. Traditionally used for char_id, but AO2 might use it to dictate flip state if the server support packet conversion(changing this field to char_id for 1.x clients)
+A potentially ambiguous field. Traditionally used for char_id, but AO2 might use it to dictate flip state if the server support packet conversion(changing this field to char_id for 1.x clients). For the flip usage:  
+* 0 = no flip  
+* 1 = flip  
 
 ### **realization - 13**
-Dictates whether a realization flash and sfx should play or not
+Dictates whether a realization flash and sfx should play or not  
+* 0 = no realization
+* 1 = realization  
 
 ### **text_color - 14**
 A number that specifices which color the text of the chat message should be
