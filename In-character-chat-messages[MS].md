@@ -1,6 +1,7 @@
 When the application receives a packet with the header MS, it checks if the amount of elements is valid. If it is not, it's discarded. If it is, it calls handle_chatmessage in courtroom, passing the elements as a pointer. The packet is formatted as follows:
 
-MS#chat#  
+MS#  
+chat#  
 pre-emote#  
 character#  
 emote#  
@@ -19,7 +20,11 @@ text_color#%
 The - X shows which position in the contents array the element is  
 
 ### **chat - 0**
-Static value. Might be possible to replace with a variable without breaking compatibility.
+Static value. AO2 uses this as a desk modifier as well.  
+* 0 = no desk
+* 1 = desk
+
+Also, the positions "def", "pro", and "wit" default to desk and the positions "hld", "hlp" and "jud" to no desk if it's "chat".
 
 ### **pre_emote - 1**
 The gif that plays before the character starts talking, not with the .gif file extension
