@@ -12,8 +12,8 @@ emote_modifier#
 char_id#  
 sfx_delay#  
 shout_modifier#  
-evidence#  
-placeholder#  
+evidence_id#  
+char_id/flip_modifier#  
 realization#  
 text_color#%  
   
