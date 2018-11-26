@@ -1,0 +1,18 @@
+```
+base/
+  backgrounds/
+    default/
+  characters/
+  evidence/
+  misc/
+    default/
+  sounds/
+    general/
+    music/
+  themes/
+    default/
+  callwords.ini
+  config.ini
+  serverlist.txt
+Attorney_Online.exe
+```
