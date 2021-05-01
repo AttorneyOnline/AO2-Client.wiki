@@ -1,4 +1,4 @@
-As of August 5 of 2019 AO2 with support for localization is on branch `i18n`. Make sure to use and push changes to that branch until it's merged to master.
+As of August 5 of 2019 AO2 has support for localization is on branch `i18n`. Make sure to use and push changes to that branch until it's merged to master.
 
 To make a new translation follow these steps:
 1. Edit the TRANSLATIONS section of Attorney_Online.pro adding a file for the translation you're going to make.
