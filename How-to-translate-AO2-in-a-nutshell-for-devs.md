@@ -1,6 +1,6 @@
 ~~As of August 5 of 2019 AO2 has support for localization on branch `i18n`. Make sure to use and push changes to that branch until it's merged to master.~~
 
-As of many moons ago `i18n` was merged into master, but ask longbyte was is actually the development branch at the moment you're reading this since it always changes.
+As of many moons ago `i18n` was merged into master, but ask longbyte what is actually the development branch at the moment you're reading this since it always changes.
 
 To make a new translation follow these steps:
 1. Edit the TRANSLATIONS section of Attorney_Online.pro adding a file for the translation you're going to make.
